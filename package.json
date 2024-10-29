@@ -1,6 +1,6 @@
 {
   "name": "@janiscommerce/model",
-  "version": "8.7.0",
+  "version": "8.8.0-beta.0",
   "description": "A package for managing Janis Models",
   "main": "lib/model.js",
   "scripts": {
@@ -9,7 +9,7 @@
     "watch-test": "export TEST_ENV=true; mocha --exit -R nyan -w --recursive tests/",
     "coverage": "nyc npm test",
     "lint": "eslint lib/ tests/",
-    "build-types": "tsc lib/model.js --declaration --allowJs --emitDeclarationOnly --outDir types",
+    "build-types": "node init && tsc lib/model.js --declaration --allowJs --emitDeclarationOnly --outDir types",
     "prepare": "husky install",
     "postpublish": "./.postpublish.sh"
   },
