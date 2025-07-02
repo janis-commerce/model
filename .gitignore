@@ -57,7 +57,7 @@ types/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 # next.js build output
 .next
+config.bat
